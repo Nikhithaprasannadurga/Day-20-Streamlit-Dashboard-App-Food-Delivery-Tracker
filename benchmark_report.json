@@ -1,0 +1,31 @@
+{
+  "records": 40000,
+  "kpis": {
+    "total_orders": 40000,
+    "delivered_orders": 36349,
+    "total_sales": 24025090.259999998,
+    "average_order_value": 660.956016946821,
+    "average_delivery_minutes": 33.44976202921676
+  },
+  "timings": [
+    {
+      "generation_seconds": 0.31686639998224564,
+      "validation_aggregation_seconds": 0.06342140000197105,
+      "total_seconds": 0.3802877999842167
+    },
+    {
+      "generation_seconds": 0.26372789999004453,
+      "validation_aggregation_seconds": 0.043196799990255386,
+      "total_seconds": 0.3069246999802999
+    },
+    {
+      "generation_seconds": 0.5806930999970064,
+      "validation_aggregation_seconds": 0.03926949997548945,
+      "total_seconds": 0.6199625999724958
+    }
+  ],
+  "median_generation_seconds": 0.31686639998224564,
+  "median_validation_aggregation_seconds": 0.043196799990255386,
+  "median_total_seconds": 0.3802877999842167,
+  "note": "Synthetic local benchmark; excludes Streamlit/browser rendering."
+}
